@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CURRICULUM VITAE</title>
+
+    <meta name="robots" content="noindex, nofollow">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #111;
+            color: #f5f5f5;
+            line-height: 1.6;
+        }
+
+        
+        header {
+            background: linear-gradient(to bottom, #ff6a00 0%, #ff6a00 55%, #1a1a1a 85%, #111 100%);
+            padding: 60px 20px 70px 20px;
+            text-align: center;
+            animation: fadeDown 1s ease;
+            position: relative;
+        }
+
+        
+        header::after {
+            content: "";
+            position: absolute;
+            bottom: 25px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background: #111;
+            opacity: 0.6;
+            border-radius: 5px;
+        }
+
+        header h1 {
+            font-size: 42px;
+            font-weight: 700;
+            letter-spacing: 3px;
+            color: #111;
+            text-transform: uppercase;
+            position: relative;
+        }
+
+        
+        
+
+        header p {
+            margin-top: 12px;
+            color: #222;
+            font-weight: 300;
+            letter-spacing: 3px;
+            font-size: 14px;
+        }
+
+        
+        .container {
+            max-width: 1100px;
+            margin: 0 auto 60px auto;
+            background: #1a1a1a;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.6);
+            display: grid;
+            grid-template-columns: 320px 1fr;
+            animation: fadeUp 1.2s ease;
+        }
+
+        .sidebar {
+            background: #000;
+            padding: 40px 25px;
+            border-right: 3px solid #ff6a00;
+        }
+
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #ff6a00;
+            display: block;
+            margin: 0 auto 20px auto;
+        }
+
+        .profile-name {
+            text-align: center;
+            font-size: 34px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            margin-bottom: 30px;
+            line-height: 1.2;
+        }
+
+        
+
+        .sidebar section { margin-bottom: 30px; }
+
+        .sidebar h3 {
+            font-size: 14px;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+            color: #ff6a00;
+            letter-spacing: 1px;
+        }
+
+        .sidebar p { font-size: 14px; margin-bottom: 2px; }
+
+        .main { padding: 40px; }
+
+        .main section {
+            margin-bottom: 40px;
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeInUp 0.8s ease forwards;
+        }
+
+        .main section:nth-child(1) { animation-delay: 0.2s; }
+        .main section:nth-child(2) { animation-delay: 0.4s; }
+        .main section:nth-child(3) { animation-delay: 0.6s; }
+        .main section:nth-child(4) { animation-delay: 0.8s; }
+        .main section:nth-child(5) { animation-delay: 1s; }
+
+        .main h3 {
+            font-size: 18px;
+            margin-bottom: 15px;
+            color: #ff8c00;
+            position: relative;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .main h3::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: -6px;
+            width: 50px;
+            height: 3px;
+            background: #ff6a00;
+            border-radius: 5px;
+        }
+
+        .card {
+            margin-bottom: 15px;
+            padding: 15px;
+            background: #222;
+            border-left: 3px solid #ff6a00;
+            border-radius: 10px;
+            transition: background 0.3s ease;
+        }
+
+        
+
+        @keyframes fadeUp {
+            from { opacity: 0; transform: translateY(40px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fadeDown {
+            from { opacity: 0; transform: translateY(-40px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fadeInUp {
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @media (max-width: 900px) {
+            .container { grid-template-columns: 1fr; }
+            .sidebar { border-right: none; border-bottom: 3px solid #ff6a00; }
+        }
+    </style>
+</head>
+<body>
+
+<canvas id="fireCanvas"></canvas>
+
+<header>
+    <h1>CURRICULUM VITAE</h1>
+</header>
+
+<div class="container">
+
+    <aside class="sidebar">
+        <img src="profileimage.jpg" alt="Foto de Perfil" class="profile-img">
+        <h2 class="profile-name">Saul Mario<br>Marca Vasquez</h2>
+
+        <section>
+            <h3>Datos Personales</h3>
+            <p><strong>Teléfono:</strong> +591 73881411</p>
+            <p><strong>Fecha de Nacimiento:</strong> 15/07/2005</p>
+            <p><strong>Correo:</strong> mariomarca575@gmail.com</p>
+        </section>
+
+        <section>
+            <h3>Idiomas</h3>
+            <p>Español</p>
+            <p>Inglés B1</p>
+        </section>
+
+        <section>
+            <h3>Referencias</h3>
+            <p>Varinia Vasquez Burgos (Madre)(+591 74247545)</p>
+        </section>
+    </aside>
+
+    <main class="main">
+
+        <section>
+            <h3>Datos Académicos</h3>
+            <div class="card">
+                <strong>INSTITUCIONES EDUCATIVAS:<br>
+                <strong>Primaria:<br>
+                <strong>-U.E. Maria Rita Romano<br>
+                <strong>Secundaria:<br>
+                <strong>-U.E. Chorolque<br>
+                <strong>Superior:<br>
+                <strong>-Instituto Tecnico Promocion Profesional del Ejercito<br>
+                <strong>-Universidad San Francisco Xavier (En Curso)<br>
+            </div>
+            <div class="card">
+                <strong>TITULOS:<br>
+                <strong>-Tecnico Medio en Electricidad<br>
+                <strong>-Tecnico Auxiliar en Tecnologia de la Informacion Digital<br>
+            </div>
+        </section>
+
+        <section>
+            <h3>Experiencia Profesional</h3>
+            <div class="card">
+                <strong>Soporte Tecnico Independiente</strong> – Trabajo Autonomo-(2024-Actualidad)<br>
+                -Mantenimiento de Hardware Interno<br>
+                -Instalación y configuración de sistemas operativos Windows.<br>
+                -Eliminación de virus y optimización del rendimiento del sistema.<br>
+                -Limpieza de archivos temporales y mejora de almacenamiento.<br>
+            </div>
+        </section>
+
+
+
+        <section>
+            <h3>Otros Cursos y Seminarios</h3>
+            <div class="card">-Curso de Liderazgo para el Desarrollo de Habilidades Blandas-Centro de Capacitaciones EDUCEM<br>
+            -Seminario de Competencias Psicosociales-Gruppo AVANTI Manageriale</div>
+        </section>
+
+        <section>
+            <h3>Habilidades / Competencias</h3>
+            <div class="card">
+                -Trabajo en equipo<br>
+                -Aprendizaje Rapido<br>
+                -Resolucion de Problemas<br>
+                -Python Intermedio (En Desarrollo)<br>
+                -Ingles B2 (En Desarrollo)<br>
+                -Mecanografia (En Desarrollo)<br>
+            </div>
+        </section>
+
+        <section>
+            <h3>Motivación</h3>
+            <div class="card">
+                Desde que tuve mi primer contacto con una computadora en mis primeros años de educación, surgió en mí un interés genuino por comprender el funcionamiento de las mismas. En un inicio mi curiosidad estaba orientada al entretenimiento que podía obtener; sin embargo, con el paso del tiempo, esa motivación fue evolucionando hacia un deseo más profundo.<br>
+Me siento agradecido por haber tenido la oportunidad de aprender sobre la tecnología en la primaria pues en aquel entonces no era muy común poder contar con esta posibilidad a comparación de hoy en día. Aquella experiencia inicial marcó el comienzo de un proceso de aprendizaje constante que fui fortaleciendo conforme iba creciendo. Aunque en ciertos momentos creí no poder dedicar más tiempo a mi formación, siempre busqué aprovechar las oportunidades que se me presentaron para continuar ampliando mis conocimientos en el ámbito tecnológico. Si bien exploré otras áreas y aptitudes desarrollando en el proceso más habilidades, sé que es en la tecnología donde encuentro mayor motivación y disposición para invertir tiempo y esfuerzo y es de lo que quiero vivir.<br>
+Ingresé a la carrera de Ingeniería de Sistemas porque poder estudiar esta carrera me permite la posibilidad de transformar mi meta e interés personal en una formación profesional estructurada que me permita comprender la tecnología desde una perspectiva analítica, lógica y orientada a la resolución de problemas, y así fortalecer mis conocimientos, consolidar mis competencias y habilidades para salir como un profesional capaz de desempeñarme en el ámbito laboral. 
+
+            </div>
+        </section>
+
+    </main>
+</div>
+
+
+<script>
+const canvas = document.getElementById('fireCanvas');
+const ctx = canvas.getContext('2d');
+
+function resizeCanvas() {
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+}
+resizeCanvas();
+window.addEventListener('resize', resizeCanvas);
+
+canvas.style.position = 'fixed';
+canvas.style.top = '0';
+canvas.style.left = '0';
+canvas.style.zIndex = '-1';
+canvas.style.pointerEvents = 'none';
+
+let sparks = [];
+
+function createSpark() {
+    let originType = Math.random();
+    let x, y;
+
+    if (originType < 0.6) {
+        x = Math.random() * canvas.width;
+        y = canvas.height + 20;
+    } else if (originType < 0.8) {
+        x = -20;
+        y = Math.random() * canvas.height;
+    } else {
+        x = canvas.width + 20;
+        y = Math.random() * canvas.height;
+    }
+
+
+    let slowFade = Math.random() < 0.4; 
+
+    sparks.push({
+        x: x,
+        y: y,
+        radius: Math.random() * 1.5 + 0.5,
+        speedX: (Math.random() - 0.5) * 0.6,
+        speedY: Math.random() * -0.8 - 0.2,
+        alpha: Math.random() * 0.4 + 0.3,
+        fadeRate: slowFade ? 0.00015 : 0.0007
+    });
+}
+
+function updateSparks() {
+    for (let i = 0; i < sparks.length; i++) {
+        let s = sparks[i];
+        s.x += s.speedX;
+        s.y += s.speedY;
+        s.alpha -= s.fadeRate;
+
+        
+        if (
+            s.x < -50 ||
+            s.x > canvas.width + 50 ||
+            s.y < -50 ||
+            s.y > canvas.height + 50 ||
+            s.alpha <= 0
+        ) {
+            sparks.splice(i, 1);
+            i--;
+        }
+    }
+}
+
+function drawSparks() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    ctx.globalCompositeOperation = "lighter";
+
+    for (let s of sparks) {
+        ctx.beginPath();
+        ctx.arc(s.x, s.y, s.radius, 0, Math.PI * 2);
+        ctx.fillStyle = `rgba(255, ${Math.floor(Math.random()*80)}, 0, ${s.alpha})`;
+        ctx.fill();
+    }
+}
+
+function animate() {
+    if (sparks.length < 90) createSpark();
+    updateSparks();
+    drawSparks();
+    requestAnimationFrame(animate);
+}
+
+animate();
+</script>
+
+</body>
+</html>
